@@ -22,3 +22,14 @@ def forecast(station: str, as_of: str | None = None):
         return make_forecast(station, as_of)
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
+
+
+@app.get("/accuracy")
+def accuracy():
+    """How the live forecasts have done so far (filled in by update.py)."""
+    import pandas as pd
+    from forecast import ROOT
+    path = ROOT / "data" / "monitor" / "accuracy.csv"
+    if not path.exists():
+        return []
+    return pd.read_csv(path).to_dict(orient="records")

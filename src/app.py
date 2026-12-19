@@ -77,3 +77,13 @@ for col, h, label in zip(cols, [6, 24, 72], ["In 6 hours", "In 24 hours", "In 3 
 
 with st.expander("Show the numbers"):
     st.dataframe(fc.assign(time=fc["time"].dt.strftime("%a %d %b %I:%M %p")), hide_index=True)
+
+with st.expander("How accurate has it been? (live check)"):
+    acc = requests.get(f"{API}/accuracy", timeout=10).json()
+    if not acc:
+        st.write("No forecasts have come due yet. Run `python src/update.py` every hour and check back.")
+    else:
+        acc = pd.DataFrame(acc).rename(columns={"horizon_h": "hours ahead", "forecasts_checked": "checked",
+                                                 "mae": "avg error (µg/m³)", "inside_range": "inside range"})
+        st.dataframe(acc, hide_index=True)
+        st.caption("avg error = how far off the best guess was on average · inside range = share of real values inside the shaded band (aim: about 0.8)")
