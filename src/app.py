@@ -21,7 +21,7 @@ def band(value):
 
 st.set_page_config(page_title="Mumbai Air Forecast", page_icon="🌫️", layout="centered")
 st.title("Mumbai Air Forecast")
-st.caption("PM2.5 forecast for the next 72 hours · replay mode (uses our latest saved data)")
+st.caption("Live PM2.5 forecast for the next 72 hours, for 6 stations across Mumbai")
 
 try:
     stations = requests.get(f"{API}/stations", timeout=10).json()
@@ -49,7 +49,10 @@ name, color = band(now_val)
 c1, c2 = st.columns([1, 2])
 c1.metric("PM2.5 right now", f"{now_val} µg/m³" if now_val is not None else "—")
 c2.markdown(f"<div style='margin-top:28px;font-size:22px;font-weight:700;color:{color}'>{name}</div>"
-            f"<div style='color:#475569'>as of {as_of:%a %d %b, %I:%M %p} IST</div>", unsafe_allow_html=True)
+            f"<div style='color:#475569'>last reading {as_of:%a %d %b, %I:%M %p} IST "
+            f"({data['data_age_hours']:.0f} h ago)</div>", unsafe_allow_html=True)
+if data["data_age_hours"] > 6:
+    st.warning("This station hasn't reported for a while, so the forecast starts from older data.")
 
 # --- Chart: likely range (band) + best guess (line) + what actually happened (dots) ---
 st.subheader("Next 72 hours")
@@ -58,9 +61,8 @@ band_layer = base.mark_area(opacity=0.25, color="#0F5E66").encode(
     y=alt.Y("low:Q", title="PM2.5 (µg/m³)"), y2="high:Q")
 line_layer = base.mark_line(point=True, color="#0F5E66", strokeWidth=3).encode(
     y="pm25:Q", tooltip=[alt.Tooltip("time:T", format="%a %d %b %I %p"), "pm25", "low", "high", "actual"])
-actual_layer = base.mark_point(shape="diamond", size=90, color="#EA580C", filled=True).encode(y="actual:Q")
-st.altair_chart(band_layer + line_layer + actual_layer, width="stretch")
-st.caption("Line = best guess · shaded = likely range (about 8 in 10 times) · orange diamonds = what really happened")
+st.altair_chart(band_layer + line_layer, width="stretch")
+st.caption("Line = best guess · shaded = likely range (about 8 in 10 times)")
 
 # --- Cards ---
 st.subheader("At a glance")
