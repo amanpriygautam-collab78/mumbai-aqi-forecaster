@@ -1,0 +1,842 @@
+station,time,pm25
+"Borivali East, Mumbai - MPCB",2026-12-15T12:00:00+00:00,36.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T12:00:00+00:00,54.3
+"Colaba, Mumbai - MPCB",2026-12-15T12:00:00+00:00,30.5
+"Kurla, Mumbai - MPCB",2026-12-15T12:00:00+00:00,45.5
+"Mahape, Navi Mumbai - MPCB",2026-12-15T12:00:00+00:00,48.6
+"Powai, Mumbai - MPCB",2026-12-15T12:00:00+00:00,40.1
+"Borivali East, Mumbai - MPCB",2026-12-15T13:00:00+00:00,38.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T13:00:00+00:00,56.5
+"Colaba, Mumbai - MPCB",2026-12-15T13:00:00+00:00,30.8
+"Kurla, Mumbai - MPCB",2026-12-15T13:00:00+00:00,53.8
+"Mahape, Navi Mumbai - MPCB",2026-12-15T13:00:00+00:00,48.5
+"Powai, Mumbai - MPCB",2026-12-15T13:00:00+00:00,36.7
+"Borivali East, Mumbai - MPCB",2026-12-15T14:00:00+00:00,41.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T14:00:00+00:00,55.7
+"Colaba, Mumbai - MPCB",2026-12-15T14:00:00+00:00,31.9
+"Kurla, Mumbai - MPCB",2026-12-15T14:00:00+00:00,54.2
+"Mahape, Navi Mumbai - MPCB",2026-12-15T14:00:00+00:00,61.8
+"Powai, Mumbai - MPCB",2026-12-15T14:00:00+00:00,34.9
+"Borivali East, Mumbai - MPCB",2026-12-15T15:00:00+00:00,40.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T15:00:00+00:00,57.6
+"Colaba, Mumbai - MPCB",2026-12-15T15:00:00+00:00,33.9
+"Kurla, Mumbai - MPCB",2026-12-15T15:00:00+00:00,52.4
+"Mahape, Navi Mumbai - MPCB",2026-12-15T15:00:00+00:00,81.2
+"Powai, Mumbai - MPCB",2026-12-15T15:00:00+00:00,29.9
+"Borivali East, Mumbai - MPCB",2026-12-15T16:00:00+00:00,36.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T16:00:00+00:00,64.0
+"Colaba, Mumbai - MPCB",2026-12-15T16:00:00+00:00,36.8
+"Kurla, Mumbai - MPCB",2026-12-15T16:00:00+00:00,59.8
+"Mahape, Navi Mumbai - MPCB",2026-12-15T16:00:00+00:00,137.0
+"Powai, Mumbai - MPCB",2026-12-15T16:00:00+00:00,30.7
+"Borivali East, Mumbai - MPCB",2026-12-15T17:00:00+00:00,36.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T17:00:00+00:00,65.3
+"Colaba, Mumbai - MPCB",2026-12-15T17:00:00+00:00,39.3
+"Kurla, Mumbai - MPCB",2026-12-15T17:00:00+00:00,78.3
+"Mahape, Navi Mumbai - MPCB",2026-12-15T17:00:00+00:00,82.4
+"Powai, Mumbai - MPCB",2026-12-15T17:00:00+00:00,32.0
+"Borivali East, Mumbai - MPCB",2026-12-15T18:00:00+00:00,35.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T18:00:00+00:00,66.5
+"Colaba, Mumbai - MPCB",2026-12-15T18:00:00+00:00,44.5
+"Kurla, Mumbai - MPCB",2026-12-15T18:00:00+00:00,71.6
+"Mahape, Navi Mumbai - MPCB",2026-12-15T18:00:00+00:00,73.5
+"Powai, Mumbai - MPCB",2026-12-15T18:00:00+00:00,35.7
+"Borivali East, Mumbai - MPCB",2026-12-15T19:00:00+00:00,29.4
+"Colaba, Mumbai - MPCB",2026-12-15T19:00:00+00:00,49.3
+"Kurla, Mumbai - MPCB",2026-12-15T19:00:00+00:00,64.2
+"Mahape, Navi Mumbai - MPCB",2026-12-15T19:00:00+00:00,49.4
+"Powai, Mumbai - MPCB",2026-12-15T19:00:00+00:00,54.5
+"Borivali East, Mumbai - MPCB",2026-12-15T20:00:00+00:00,27.2
+"Borivali East, Mumbai - MPCB",2026-12-15T21:00:00+00:00,26.0
+"Borivali East, Mumbai - MPCB",2026-12-15T22:00:00+00:00,24.5
+"Borivali East, Mumbai - MPCB",2026-12-15T23:00:00+00:00,24.4
+"Borivali East, Mumbai - MPCB",2026-12-16T00:00:00+00:00,25.9
+"Borivali East, Mumbai - MPCB",2026-12-16T01:00:00+00:00,27.7
+"Borivali East, Mumbai - MPCB",2026-12-16T02:00:00+00:00,30.4
+"Borivali East, Mumbai - MPCB",2026-12-16T03:00:00+00:00,32.9
+"Borivali East, Mumbai - MPCB",2026-12-16T04:00:00+00:00,37.9
+"Borivali East, Mumbai - MPCB",2026-12-16T05:00:00+00:00,47.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T21:00:00+00:00,64.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T22:00:00+00:00,64.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-15T23:00:00+00:00,58.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T00:00:00+00:00,57.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T01:00:00+00:00,43.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T02:00:00+00:00,44.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T03:00:00+00:00,62.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T04:00:00+00:00,68.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T05:00:00+00:00,71.5
+"Colaba, Mumbai - MPCB",2026-12-15T20:00:00+00:00,52.9
+"Colaba, Mumbai - MPCB",2026-12-15T21:00:00+00:00,57.1
+"Colaba, Mumbai - MPCB",2026-12-15T22:00:00+00:00,59.4
+"Colaba, Mumbai - MPCB",2026-12-15T23:00:00+00:00,66.4
+"Colaba, Mumbai - MPCB",2026-12-16T00:00:00+00:00,67.9
+"Colaba, Mumbai - MPCB",2026-12-16T01:00:00+00:00,61.3
+"Colaba, Mumbai - MPCB",2026-12-16T02:00:00+00:00,63.8
+"Colaba, Mumbai - MPCB",2026-12-16T03:00:00+00:00,65.0
+"Colaba, Mumbai - MPCB",2026-12-16T04:00:00+00:00,63.9
+"Colaba, Mumbai - MPCB",2026-12-16T05:00:00+00:00,58.2
+"Kurla, Mumbai - MPCB",2026-12-15T20:00:00+00:00,60.9
+"Kurla, Mumbai - MPCB",2026-12-15T21:00:00+00:00,55.3
+"Kurla, Mumbai - MPCB",2026-12-15T22:00:00+00:00,51.3
+"Kurla, Mumbai - MPCB",2026-12-15T23:00:00+00:00,56.8
+"Kurla, Mumbai - MPCB",2026-12-16T00:00:00+00:00,58.3
+"Kurla, Mumbai - MPCB",2026-12-16T01:00:00+00:00,62.1
+"Kurla, Mumbai - MPCB",2026-12-16T02:00:00+00:00,70.3
+"Kurla, Mumbai - MPCB",2026-12-16T03:00:00+00:00,72.2
+"Kurla, Mumbai - MPCB",2026-12-16T04:00:00+00:00,72.0
+"Kurla, Mumbai - MPCB",2026-12-16T05:00:00+00:00,68.9
+"Mahape, Navi Mumbai - MPCB",2026-12-15T20:00:00+00:00,49.2
+"Mahape, Navi Mumbai - MPCB",2026-12-15T21:00:00+00:00,47.3
+"Mahape, Navi Mumbai - MPCB",2026-12-15T22:00:00+00:00,49.9
+"Mahape, Navi Mumbai - MPCB",2026-12-15T23:00:00+00:00,73.3
+"Mahape, Navi Mumbai - MPCB",2026-12-16T00:00:00+00:00,51.4
+"Mahape, Navi Mumbai - MPCB",2026-12-16T01:00:00+00:00,46.4
+"Mahape, Navi Mumbai - MPCB",2026-12-16T02:00:00+00:00,50.7
+"Mahape, Navi Mumbai - MPCB",2026-12-16T03:00:00+00:00,40.6
+"Mahape, Navi Mumbai - MPCB",2026-12-16T04:00:00+00:00,33.8
+"Mahape, Navi Mumbai - MPCB",2026-12-16T05:00:00+00:00,40.6
+"Powai, Mumbai - MPCB",2026-12-15T20:00:00+00:00,49.9
+"Powai, Mumbai - MPCB",2026-12-15T21:00:00+00:00,37.2
+"Powai, Mumbai - MPCB",2026-12-15T22:00:00+00:00,37.3
+"Powai, Mumbai - MPCB",2026-12-15T23:00:00+00:00,30.5
+"Powai, Mumbai - MPCB",2026-12-16T00:00:00+00:00,28.2
+"Powai, Mumbai - MPCB",2026-12-16T01:00:00+00:00,32.3
+"Powai, Mumbai - MPCB",2026-12-16T02:00:00+00:00,35.1
+"Powai, Mumbai - MPCB",2026-12-16T03:00:00+00:00,45.9
+"Powai, Mumbai - MPCB",2026-12-16T04:00:00+00:00,52.7
+"Powai, Mumbai - MPCB",2026-12-16T05:00:00+00:00,52.2
+"Borivali East, Mumbai - MPCB",2026-12-16T06:00:00+00:00,58.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T06:00:00+00:00,73.8
+"Colaba, Mumbai - MPCB",2026-12-16T06:00:00+00:00,61.3
+"Kurla, Mumbai - MPCB",2026-12-16T06:00:00+00:00,62.9
+"Mahape, Navi Mumbai - MPCB",2026-12-16T06:00:00+00:00,49.0
+"Powai, Mumbai - MPCB",2026-12-16T06:00:00+00:00,52.7
+"Borivali East, Mumbai - MPCB",2026-12-16T07:00:00+00:00,67.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T07:00:00+00:00,76.8
+"Colaba, Mumbai - MPCB",2026-12-16T07:00:00+00:00,51.3
+"Kurla, Mumbai - MPCB",2026-12-16T07:00:00+00:00,72.1
+"Mahape, Navi Mumbai - MPCB",2026-12-16T07:00:00+00:00,55.8
+"Powai, Mumbai - MPCB",2026-12-16T07:00:00+00:00,56.4
+"Borivali East, Mumbai - MPCB",2026-12-16T08:00:00+00:00,67.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T08:00:00+00:00,80.5
+"Colaba, Mumbai - MPCB",2026-12-16T08:00:00+00:00,35.4
+"Kurla, Mumbai - MPCB",2026-12-16T08:00:00+00:00,73.9
+"Mahape, Navi Mumbai - MPCB",2026-12-16T08:00:00+00:00,73.6
+"Powai, Mumbai - MPCB",2026-12-16T08:00:00+00:00,62.8
+"Borivali East, Mumbai - MPCB",2026-12-16T09:00:00+00:00,62.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T09:00:00+00:00,80.1
+"Colaba, Mumbai - MPCB",2026-12-16T09:00:00+00:00,36.9
+"Kurla, Mumbai - MPCB",2026-12-16T09:00:00+00:00,61.0
+"Mahape, Navi Mumbai - MPCB",2026-12-16T09:00:00+00:00,67.5
+"Powai, Mumbai - MPCB",2026-12-16T09:00:00+00:00,64.0
+"Borivali East, Mumbai - MPCB",2026-12-16T10:00:00+00:00,55.8
+"Borivali East, Mumbai - MPCB",2026-12-16T11:00:00+00:00,51.0
+"Borivali East, Mumbai - MPCB",2026-12-16T12:00:00+00:00,60.6
+"Borivali East, Mumbai - MPCB",2026-12-16T13:00:00+00:00,56.1
+"Borivali East, Mumbai - MPCB",2026-12-16T14:00:00+00:00,54.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T10:00:00+00:00,76.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T11:00:00+00:00,78.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T12:00:00+00:00,74.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T13:00:00+00:00,68.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T14:00:00+00:00,72.1
+"Colaba, Mumbai - MPCB",2026-12-16T10:00:00+00:00,37.4
+"Colaba, Mumbai - MPCB",2026-12-16T11:00:00+00:00,37.0
+"Colaba, Mumbai - MPCB",2026-12-16T12:00:00+00:00,39.0
+"Colaba, Mumbai - MPCB",2026-12-16T13:00:00+00:00,37.3
+"Colaba, Mumbai - MPCB",2026-12-16T14:00:00+00:00,34.7
+"Kurla, Mumbai - MPCB",2026-12-16T10:00:00+00:00,51.3
+"Kurla, Mumbai - MPCB",2026-12-16T11:00:00+00:00,57.3
+"Kurla, Mumbai - MPCB",2026-12-16T12:00:00+00:00,61.0
+"Kurla, Mumbai - MPCB",2026-12-16T13:00:00+00:00,67.8
+"Kurla, Mumbai - MPCB",2026-12-16T14:00:00+00:00,78.4
+"Mahape, Navi Mumbai - MPCB",2026-12-16T10:00:00+00:00,79.8
+"Mahape, Navi Mumbai - MPCB",2026-12-16T11:00:00+00:00,85.0
+"Mahape, Navi Mumbai - MPCB",2026-12-16T12:00:00+00:00,59.1
+"Mahape, Navi Mumbai - MPCB",2026-12-16T13:00:00+00:00,91.0
+"Mahape, Navi Mumbai - MPCB",2026-12-16T14:00:00+00:00,115.0
+"Powai, Mumbai - MPCB",2026-12-16T10:00:00+00:00,47.8
+"Powai, Mumbai - MPCB",2026-12-16T11:00:00+00:00,45.8
+"Powai, Mumbai - MPCB",2026-12-16T12:00:00+00:00,46.3
+"Powai, Mumbai - MPCB",2026-12-16T13:00:00+00:00,43.9
+"Powai, Mumbai - MPCB",2026-12-16T14:00:00+00:00,42.7
+"Borivali East, Mumbai - MPCB",2026-12-16T15:00:00+00:00,50.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T15:00:00+00:00,78.3
+"Colaba, Mumbai - MPCB",2026-12-16T15:00:00+00:00,35.9
+"Kurla, Mumbai - MPCB",2026-12-16T15:00:00+00:00,70.9
+"Mahape, Navi Mumbai - MPCB",2026-12-16T15:00:00+00:00,77.2
+"Powai, Mumbai - MPCB",2026-12-16T15:00:00+00:00,36.0
+"Borivali East, Mumbai - MPCB",2026-12-16T16:00:00+00:00,48.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T16:00:00+00:00,81.2
+"Colaba, Mumbai - MPCB",2026-12-16T16:00:00+00:00,35.1
+"Kurla, Mumbai - MPCB",2026-12-16T16:00:00+00:00,85.2
+"Mahape, Navi Mumbai - MPCB",2026-12-16T16:00:00+00:00,98.4
+"Powai, Mumbai - MPCB",2026-12-16T16:00:00+00:00,34.5
+"Borivali East, Mumbai - MPCB",2026-12-16T17:00:00+00:00,49.7
+"Borivali East, Mumbai - MPCB",2026-12-16T18:00:00+00:00,49.1
+"Borivali East, Mumbai - MPCB",2026-12-16T19:00:00+00:00,45.0
+"Borivali East, Mumbai - MPCB",2026-12-16T20:00:00+00:00,42.0
+"Borivali East, Mumbai - MPCB",2026-12-16T21:00:00+00:00,38.9
+"Borivali East, Mumbai - MPCB",2026-12-16T22:00:00+00:00,36.5
+"Borivali East, Mumbai - MPCB",2026-12-16T23:00:00+00:00,33.4
+"Borivali East, Mumbai - MPCB",2026-12-17T00:00:00+00:00,36.3
+"Borivali East, Mumbai - MPCB",2026-12-17T01:00:00+00:00,40.0
+"Borivali East, Mumbai - MPCB",2026-12-17T02:00:00+00:00,39.5
+"Borivali East, Mumbai - MPCB",2026-12-17T03:00:00+00:00,36.4
+"Borivali East, Mumbai - MPCB",2026-12-17T04:00:00+00:00,34.1
+"Borivali East, Mumbai - MPCB",2026-12-17T05:00:00+00:00,52.3
+"Borivali East, Mumbai - MPCB",2026-12-17T06:00:00+00:00,48.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T17:00:00+00:00,81.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T18:00:00+00:00,81.4
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T19:00:00+00:00,83.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T20:00:00+00:00,83.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T21:00:00+00:00,89.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T22:00:00+00:00,85.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-16T23:00:00+00:00,84.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T00:00:00+00:00,87.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T01:00:00+00:00,80.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T02:00:00+00:00,75.4
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T03:00:00+00:00,78.4
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T04:00:00+00:00,85.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T05:00:00+00:00,77.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T06:00:00+00:00,67.4
+"Colaba, Mumbai - MPCB",2026-12-16T17:00:00+00:00,36.0
+"Colaba, Mumbai - MPCB",2026-12-16T18:00:00+00:00,37.0
+"Colaba, Mumbai - MPCB",2026-12-16T19:00:00+00:00,40.0
+"Colaba, Mumbai - MPCB",2026-12-16T20:00:00+00:00,36.8
+"Colaba, Mumbai - MPCB",2026-12-16T21:00:00+00:00,32.4
+"Colaba, Mumbai - MPCB",2026-12-16T22:00:00+00:00,33.0
+"Colaba, Mumbai - MPCB",2026-12-16T23:00:00+00:00,35.3
+"Colaba, Mumbai - MPCB",2026-12-17T00:00:00+00:00,34.7
+"Colaba, Mumbai - MPCB",2026-12-17T01:00:00+00:00,35.3
+"Colaba, Mumbai - MPCB",2026-12-17T02:00:00+00:00,34.7
+"Colaba, Mumbai - MPCB",2026-12-17T03:00:00+00:00,36.0
+"Colaba, Mumbai - MPCB",2026-12-17T04:00:00+00:00,35.3
+"Colaba, Mumbai - MPCB",2026-12-17T05:00:00+00:00,36.3
+"Colaba, Mumbai - MPCB",2026-12-17T06:00:00+00:00,40.9
+"Kurla, Mumbai - MPCB",2026-12-16T17:00:00+00:00,85.5
+"Kurla, Mumbai - MPCB",2026-12-16T18:00:00+00:00,81.2
+"Kurla, Mumbai - MPCB",2026-12-16T19:00:00+00:00,87.9
+"Kurla, Mumbai - MPCB",2026-12-16T20:00:00+00:00,90.7
+"Kurla, Mumbai - MPCB",2026-12-16T21:00:00+00:00,83.1
+"Kurla, Mumbai - MPCB",2026-12-16T22:00:00+00:00,84.1
+"Kurla, Mumbai - MPCB",2026-12-16T23:00:00+00:00,84.4
+"Kurla, Mumbai - MPCB",2026-12-17T00:00:00+00:00,77.6
+"Kurla, Mumbai - MPCB",2026-12-17T01:00:00+00:00,75.0
+"Kurla, Mumbai - MPCB",2026-12-17T02:00:00+00:00,75.5
+"Kurla, Mumbai - MPCB",2026-12-17T03:00:00+00:00,81.8
+"Kurla, Mumbai - MPCB",2026-12-17T04:00:00+00:00,83.8
+"Kurla, Mumbai - MPCB",2026-12-17T05:00:00+00:00,84.1
+"Kurla, Mumbai - MPCB",2026-12-17T06:00:00+00:00,49.0
+"Mahape, Navi Mumbai - MPCB",2026-12-16T17:00:00+00:00,116.0
+"Mahape, Navi Mumbai - MPCB",2026-12-16T18:00:00+00:00,114.0
+"Mahape, Navi Mumbai - MPCB",2026-12-16T19:00:00+00:00,76.5
+"Mahape, Navi Mumbai - MPCB",2026-12-16T20:00:00+00:00,90.3
+"Mahape, Navi Mumbai - MPCB",2026-12-16T21:00:00+00:00,98.5
+"Mahape, Navi Mumbai - MPCB",2026-12-16T22:00:00+00:00,107.0
+"Mahape, Navi Mumbai - MPCB",2026-12-16T23:00:00+00:00,72.6
+"Mahape, Navi Mumbai - MPCB",2026-12-17T00:00:00+00:00,64.4
+"Mahape, Navi Mumbai - MPCB",2026-12-17T01:00:00+00:00,70.7
+"Mahape, Navi Mumbai - MPCB",2026-12-17T02:00:00+00:00,61.8
+"Mahape, Navi Mumbai - MPCB",2026-12-17T03:00:00+00:00,53.9
+"Mahape, Navi Mumbai - MPCB",2026-12-17T04:00:00+00:00,37.3
+"Mahape, Navi Mumbai - MPCB",2026-12-17T05:00:00+00:00,36.4
+"Mahape, Navi Mumbai - MPCB",2026-12-17T06:00:00+00:00,36.9
+"Powai, Mumbai - MPCB",2026-12-16T17:00:00+00:00,34.1
+"Powai, Mumbai - MPCB",2026-12-16T18:00:00+00:00,32.4
+"Powai, Mumbai - MPCB",2026-12-16T19:00:00+00:00,35.8
+"Powai, Mumbai - MPCB",2026-12-16T20:00:00+00:00,37.3
+"Powai, Mumbai - MPCB",2026-12-16T21:00:00+00:00,39.3
+"Powai, Mumbai - MPCB",2026-12-16T22:00:00+00:00,35.2
+"Powai, Mumbai - MPCB",2026-12-16T23:00:00+00:00,35.2
+"Powai, Mumbai - MPCB",2026-12-17T00:00:00+00:00,34.8
+"Powai, Mumbai - MPCB",2026-12-17T01:00:00+00:00,37.9
+"Powai, Mumbai - MPCB",2026-12-17T02:00:00+00:00,40.8
+"Powai, Mumbai - MPCB",2026-12-17T03:00:00+00:00,45.1
+"Powai, Mumbai - MPCB",2026-12-17T04:00:00+00:00,51.5
+"Powai, Mumbai - MPCB",2026-12-17T05:00:00+00:00,76.8
+"Powai, Mumbai - MPCB",2026-12-17T06:00:00+00:00,64.0
+"Borivali East, Mumbai - MPCB",2026-12-17T07:00:00+00:00,40.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T07:00:00+00:00,62.5
+"Colaba, Mumbai - MPCB",2026-12-17T07:00:00+00:00,42.9
+"Kurla, Mumbai - MPCB",2026-12-17T07:00:00+00:00,34.6
+"Mahape, Navi Mumbai - MPCB",2026-12-17T07:00:00+00:00,40.3
+"Powai, Mumbai - MPCB",2026-12-17T07:00:00+00:00,29.5
+"Borivali East, Mumbai - MPCB",2026-12-17T08:00:00+00:00,40.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T08:00:00+00:00,54.2
+"Colaba, Mumbai - MPCB",2026-12-17T08:00:00+00:00,34.8
+"Kurla, Mumbai - MPCB",2026-12-17T08:00:00+00:00,32.5
+"Mahape, Navi Mumbai - MPCB",2026-12-17T08:00:00+00:00,39.6
+"Powai, Mumbai - MPCB",2026-12-17T08:00:00+00:00,25.3
+"Borivali East, Mumbai - MPCB",2026-12-17T09:00:00+00:00,39.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T09:00:00+00:00,53.5
+"Colaba, Mumbai - MPCB",2026-12-17T09:00:00+00:00,33.0
+"Kurla, Mumbai - MPCB",2026-12-17T09:00:00+00:00,42.6
+"Mahape, Navi Mumbai - MPCB",2026-12-17T09:00:00+00:00,24.9
+"Powai, Mumbai - MPCB",2026-12-17T09:00:00+00:00,30.0
+"Borivali East, Mumbai - MPCB",2026-12-17T10:00:00+00:00,41.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T10:00:00+00:00,53.9
+"Colaba, Mumbai - MPCB",2026-12-17T10:00:00+00:00,36.3
+"Kurla, Mumbai - MPCB",2026-12-17T10:00:00+00:00,53.6
+"Mahape, Navi Mumbai - MPCB",2026-12-17T10:00:00+00:00,35.2
+"Powai, Mumbai - MPCB",2026-12-17T10:00:00+00:00,38.5
+"Borivali East, Mumbai - MPCB",2026-12-17T11:00:00+00:00,38.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T11:00:00+00:00,53.8
+"Colaba, Mumbai - MPCB",2026-12-17T11:00:00+00:00,33.5
+"Kurla, Mumbai - MPCB",2026-12-17T11:00:00+00:00,43.9
+"Mahape, Navi Mumbai - MPCB",2026-12-17T11:00:00+00:00,34.8
+"Powai, Mumbai - MPCB",2026-12-17T11:00:00+00:00,46.3
+"Borivali East, Mumbai - MPCB",2026-12-17T12:00:00+00:00,41.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T12:00:00+00:00,54.6
+"Colaba, Mumbai - MPCB",2026-12-17T12:00:00+00:00,34.9
+"Kurla, Mumbai - MPCB",2026-12-17T12:00:00+00:00,45.1
+"Mahape, Navi Mumbai - MPCB",2026-12-17T12:00:00+00:00,27.0
+"Powai, Mumbai - MPCB",2026-12-17T12:00:00+00:00,42.5
+"Borivali East, Mumbai - MPCB",2026-12-17T13:00:00+00:00,46.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T13:00:00+00:00,54.8
+"Colaba, Mumbai - MPCB",2026-12-17T13:00:00+00:00,37.7
+"Kurla, Mumbai - MPCB",2026-12-17T13:00:00+00:00,53.0
+"Mahape, Navi Mumbai - MPCB",2026-12-17T13:00:00+00:00,48.1
+"Powai, Mumbai - MPCB",2026-12-17T13:00:00+00:00,36.6
+"Borivali East, Mumbai - MPCB",2026-12-17T14:00:00+00:00,41.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T14:00:00+00:00,58.6
+"Colaba, Mumbai - MPCB",2026-12-17T14:00:00+00:00,34.1
+"Kurla, Mumbai - MPCB",2026-12-17T14:00:00+00:00,58.8
+"Mahape, Navi Mumbai - MPCB",2026-12-17T14:00:00+00:00,94.2
+"Powai, Mumbai - MPCB",2026-12-17T14:00:00+00:00,36.6
+"Borivali East, Mumbai - MPCB",2026-12-17T15:00:00+00:00,40.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T15:00:00+00:00,63.6
+"Colaba, Mumbai - MPCB",2026-12-17T15:00:00+00:00,34.0
+"Kurla, Mumbai - MPCB",2026-12-17T15:00:00+00:00,63.6
+"Mahape, Navi Mumbai - MPCB",2026-12-17T15:00:00+00:00,69.5
+"Powai, Mumbai - MPCB",2026-12-17T15:00:00+00:00,36.8
+"Borivali East, Mumbai - MPCB",2026-12-17T16:00:00+00:00,41.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T16:00:00+00:00,67.2
+"Colaba, Mumbai - MPCB",2026-12-17T16:00:00+00:00,33.7
+"Kurla, Mumbai - MPCB",2026-12-17T16:00:00+00:00,69.0
+"Mahape, Navi Mumbai - MPCB",2026-12-17T16:00:00+00:00,77.7
+"Powai, Mumbai - MPCB",2026-12-17T16:00:00+00:00,38.9
+"Borivali East, Mumbai - MPCB",2026-12-17T17:00:00+00:00,48.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T17:00:00+00:00,69.3
+"Colaba, Mumbai - MPCB",2026-12-17T17:00:00+00:00,35.6
+"Kurla, Mumbai - MPCB",2026-12-17T17:00:00+00:00,79.9
+"Mahape, Navi Mumbai - MPCB",2026-12-17T17:00:00+00:00,79.5
+"Powai, Mumbai - MPCB",2026-12-17T17:00:00+00:00,44.5
+"Borivali East, Mumbai - MPCB",2026-12-17T18:00:00+00:00,50.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T18:00:00+00:00,69.8
+"Colaba, Mumbai - MPCB",2026-12-17T18:00:00+00:00,35.2
+"Kurla, Mumbai - MPCB",2026-12-17T18:00:00+00:00,98.6
+"Mahape, Navi Mumbai - MPCB",2026-12-17T18:00:00+00:00,53.2
+"Powai, Mumbai - MPCB",2026-12-17T18:00:00+00:00,40.8
+"Borivali East, Mumbai - MPCB",2026-12-17T19:00:00+00:00,51.0
+"Borivali East, Mumbai - MPCB",2026-12-17T20:00:00+00:00,46.7
+"Borivali East, Mumbai - MPCB",2026-12-17T21:00:00+00:00,43.3
+"Borivali East, Mumbai - MPCB",2026-12-17T22:00:00+00:00,37.4
+"Borivali East, Mumbai - MPCB",2026-12-17T23:00:00+00:00,34.5
+"Borivali East, Mumbai - MPCB",2026-12-18T00:00:00+00:00,32.5
+"Borivali East, Mumbai - MPCB",2026-12-18T01:00:00+00:00,26.2
+"Borivali East, Mumbai - MPCB",2026-12-18T02:00:00+00:00,29.6
+"Borivali East, Mumbai - MPCB",2026-12-18T03:00:00+00:00,26.6
+"Borivali East, Mumbai - MPCB",2026-12-18T04:00:00+00:00,27.6
+"Borivali East, Mumbai - MPCB",2026-12-18T05:00:00+00:00,37.9
+"Borivali East, Mumbai - MPCB",2026-12-18T06:00:00+00:00,31.0
+"Borivali East, Mumbai - MPCB",2026-12-18T07:00:00+00:00,29.2
+"Borivali East, Mumbai - MPCB",2026-12-18T08:00:00+00:00,30.4
+"Borivali East, Mumbai - MPCB",2026-12-18T09:00:00+00:00,25.7
+"Borivali East, Mumbai - MPCB",2026-12-18T10:00:00+00:00,23.4
+"Borivali East, Mumbai - MPCB",2026-12-18T11:00:00+00:00,29.5
+"Borivali East, Mumbai - MPCB",2026-12-18T12:00:00+00:00,35.7
+"Borivali East, Mumbai - MPCB",2026-12-18T13:00:00+00:00,38.1
+"Borivali East, Mumbai - MPCB",2026-12-18T14:00:00+00:00,37.1
+"Borivali East, Mumbai - MPCB",2026-12-18T15:00:00+00:00,34.9
+"Borivali East, Mumbai - MPCB",2026-12-18T16:00:00+00:00,32.5
+"Borivali East, Mumbai - MPCB",2026-12-18T17:00:00+00:00,32.7
+"Borivali East, Mumbai - MPCB",2026-12-18T18:00:00+00:00,33.8
+"Borivali East, Mumbai - MPCB",2026-12-18T19:00:00+00:00,28.2
+"Borivali East, Mumbai - MPCB",2026-12-18T20:00:00+00:00,27.8
+"Borivali East, Mumbai - MPCB",2026-12-18T21:00:00+00:00,25.4
+"Borivali East, Mumbai - MPCB",2026-12-18T22:00:00+00:00,23.7
+"Borivali East, Mumbai - MPCB",2026-12-18T23:00:00+00:00,26.9
+"Borivali East, Mumbai - MPCB",2026-12-19T00:00:00+00:00,25.6
+"Borivali East, Mumbai - MPCB",2026-12-19T01:00:00+00:00,23.7
+"Borivali East, Mumbai - MPCB",2026-12-19T02:00:00+00:00,23.0
+"Borivali East, Mumbai - MPCB",2026-12-19T03:00:00+00:00,22.4
+"Borivali East, Mumbai - MPCB",2026-12-19T04:00:00+00:00,43.9
+"Borivali East, Mumbai - MPCB",2026-12-19T05:00:00+00:00,45.2
+"Borivali East, Mumbai - MPCB",2026-12-19T06:00:00+00:00,39.6
+"Borivali East, Mumbai - MPCB",2026-12-19T07:00:00+00:00,41.4
+"Borivali East, Mumbai - MPCB",2026-12-19T08:00:00+00:00,42.6
+"Borivali East, Mumbai - MPCB",2026-12-19T09:00:00+00:00,41.7
+"Borivali East, Mumbai - MPCB",2026-12-19T10:00:00+00:00,48.8
+"Borivali East, Mumbai - MPCB",2026-12-19T11:00:00+00:00,44.7
+"Borivali East, Mumbai - MPCB",2026-12-19T12:00:00+00:00,42.4
+"Borivali East, Mumbai - MPCB",2026-12-19T13:00:00+00:00,42.2
+"Borivali East, Mumbai - MPCB",2026-12-19T14:00:00+00:00,38.1
+"Borivali East, Mumbai - MPCB",2026-12-19T15:00:00+00:00,37.5
+"Borivali East, Mumbai - MPCB",2026-12-19T16:00:00+00:00,40.4
+"Borivali East, Mumbai - MPCB",2026-12-19T17:00:00+00:00,42.3
+"Borivali East, Mumbai - MPCB",2026-12-19T18:00:00+00:00,41.3
+"Borivali East, Mumbai - MPCB",2026-12-19T19:00:00+00:00,35.4
+"Borivali East, Mumbai - MPCB",2026-12-19T20:00:00+00:00,32.8
+"Borivali East, Mumbai - MPCB",2026-12-19T21:00:00+00:00,33.5
+"Borivali East, Mumbai - MPCB",2026-12-19T22:00:00+00:00,34.6
+"Borivali East, Mumbai - MPCB",2026-12-19T23:00:00+00:00,32.6
+"Borivali East, Mumbai - MPCB",2026-12-20T00:00:00+00:00,28.8
+"Borivali East, Mumbai - MPCB",2026-12-20T01:00:00+00:00,27.6
+"Borivali East, Mumbai - MPCB",2026-12-20T02:00:00+00:00,32.4
+"Borivali East, Mumbai - MPCB",2026-12-20T03:00:00+00:00,47.6
+"Borivali East, Mumbai - MPCB",2026-12-20T04:00:00+00:00,55.8
+"Borivali East, Mumbai - MPCB",2026-12-20T05:00:00+00:00,49.2
+"Borivali East, Mumbai - MPCB",2026-12-20T06:00:00+00:00,43.2
+"Borivali East, Mumbai - MPCB",2026-12-20T07:00:00+00:00,48.5
+"Borivali East, Mumbai - MPCB",2026-12-20T08:00:00+00:00,46.2
+"Borivali East, Mumbai - MPCB",2026-12-20T09:00:00+00:00,47.0
+"Borivali East, Mumbai - MPCB",2026-12-20T10:00:00+00:00,54.1
+"Borivali East, Mumbai - MPCB",2026-12-20T11:00:00+00:00,57.3
+"Borivali East, Mumbai - MPCB",2026-12-20T12:00:00+00:00,59.8
+"Borivali East, Mumbai - MPCB",2026-12-20T13:00:00+00:00,56.3
+"Borivali East, Mumbai - MPCB",2026-12-20T14:00:00+00:00,52.4
+"Borivali East, Mumbai - MPCB",2026-12-20T15:00:00+00:00,49.4
+"Borivali East, Mumbai - MPCB",2026-12-20T16:00:00+00:00,46.4
+"Borivali East, Mumbai - MPCB",2026-12-20T17:00:00+00:00,44.3
+"Borivali East, Mumbai - MPCB",2026-12-20T18:00:00+00:00,43.5
+"Borivali East, Mumbai - MPCB",2026-12-20T19:00:00+00:00,45.0
+"Borivali East, Mumbai - MPCB",2026-12-20T20:00:00+00:00,46.3
+"Borivali East, Mumbai - MPCB",2026-12-20T21:00:00+00:00,45.5
+"Borivali East, Mumbai - MPCB",2026-12-20T22:00:00+00:00,45.0
+"Borivali East, Mumbai - MPCB",2026-12-20T23:00:00+00:00,39.4
+"Borivali East, Mumbai - MPCB",2026-12-21T00:00:00+00:00,38.1
+"Borivali East, Mumbai - MPCB",2026-12-21T01:00:00+00:00,37.9
+"Borivali East, Mumbai - MPCB",2026-12-21T02:00:00+00:00,35.4
+"Borivali East, Mumbai - MPCB",2026-12-21T03:00:00+00:00,36.7
+"Borivali East, Mumbai - MPCB",2026-12-21T04:00:00+00:00,52.0
+"Borivali East, Mumbai - MPCB",2026-12-21T05:00:00+00:00,50.6
+"Borivali East, Mumbai - MPCB",2026-12-21T06:00:00+00:00,43.7
+"Borivali East, Mumbai - MPCB",2026-12-21T07:00:00+00:00,42.0
+"Borivali East, Mumbai - MPCB",2026-12-21T08:00:00+00:00,41.6
+"Borivali East, Mumbai - MPCB",2026-12-21T09:00:00+00:00,42.7
+"Borivali East, Mumbai - MPCB",2026-12-21T10:00:00+00:00,54.1
+"Borivali East, Mumbai - MPCB",2026-12-21T11:00:00+00:00,57.3
+"Borivali East, Mumbai - MPCB",2026-12-21T12:00:00+00:00,60.9
+"Borivali East, Mumbai - MPCB",2026-12-21T13:00:00+00:00,57.6
+"Borivali East, Mumbai - MPCB",2026-12-21T14:00:00+00:00,59.7
+"Borivali East, Mumbai - MPCB",2026-12-21T15:00:00+00:00,58.2
+"Borivali East, Mumbai - MPCB",2026-12-21T16:00:00+00:00,57.4
+"Borivali East, Mumbai - MPCB",2026-12-21T17:00:00+00:00,57.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T19:00:00+00:00,82.4
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T20:00:00+00:00,84.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T21:00:00+00:00,88.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T22:00:00+00:00,93.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-17T23:00:00+00:00,88.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T00:00:00+00:00,79.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T01:00:00+00:00,74.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T02:00:00+00:00,71.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T03:00:00+00:00,72.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T04:00:00+00:00,72.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T05:00:00+00:00,64.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T06:00:00+00:00,56.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T07:00:00+00:00,54.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T08:00:00+00:00,51.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T09:00:00+00:00,47.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T10:00:00+00:00,40.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T11:00:00+00:00,40.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T12:00:00+00:00,41.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T13:00:00+00:00,45.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T14:00:00+00:00,51.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T15:00:00+00:00,53.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T17:00:00+00:00,55.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T18:00:00+00:00,56.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T19:00:00+00:00,60.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T20:00:00+00:00,60.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T21:00:00+00:00,62.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T22:00:00+00:00,60.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-18T23:00:00+00:00,60.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T00:00:00+00:00,59.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T01:00:00+00:00,56.9
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T02:00:00+00:00,52.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T03:00:00+00:00,53.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T04:00:00+00:00,57.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T05:00:00+00:00,60.4
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T06:00:00+00:00,63.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T07:00:00+00:00,61.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T08:00:00+00:00,68.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T09:00:00+00:00,72.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T10:00:00+00:00,69.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T11:00:00+00:00,66.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T12:00:00+00:00,67.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T13:00:00+00:00,66.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T14:00:00+00:00,61.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T15:00:00+00:00,60.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T16:00:00+00:00,69.7
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T17:00:00+00:00,77.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-19T18:00:00+00:00,84.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T00:00:00+00:00,67.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T01:00:00+00:00,70.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T02:00:00+00:00,71.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T03:00:00+00:00,70.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T04:00:00+00:00,65.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T05:00:00+00:00,67.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T06:00:00+00:00,72.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T07:00:00+00:00,73.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T08:00:00+00:00,72.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T09:00:00+00:00,72.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T10:00:00+00:00,71.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T11:00:00+00:00,72.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T12:00:00+00:00,75.4
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T13:00:00+00:00,76.4
+"Chakala-Andheri East, Mumbai - IITM",2026-12-20T14:00:00+00:00,76.8
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T00:00:00+00:00,53.0
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T01:00:00+00:00,59.5
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T06:00:00+00:00,66.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T07:00:00+00:00,66.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T12:00:00+00:00,40.1
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T13:00:00+00:00,32.2
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T14:00:00+00:00,58.6
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T15:00:00+00:00,62.3
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T16:00:00+00:00,56.4
+"Chakala-Andheri East, Mumbai - IITM",2026-12-21T17:00:00+00:00,40.1
+"Colaba, Mumbai - MPCB",2026-12-17T19:00:00+00:00,34.0
+"Colaba, Mumbai - MPCB",2026-12-17T20:00:00+00:00,35.3
+"Colaba, Mumbai - MPCB",2026-12-17T21:00:00+00:00,33.4
+"Colaba, Mumbai - MPCB",2026-12-17T22:00:00+00:00,36.5
+"Colaba, Mumbai - MPCB",2026-12-17T23:00:00+00:00,33.8
+"Colaba, Mumbai - MPCB",2026-12-18T00:00:00+00:00,34.3
+"Colaba, Mumbai - MPCB",2026-12-18T01:00:00+00:00,32.8
+"Colaba, Mumbai - MPCB",2026-12-18T02:00:00+00:00,34.9
+"Colaba, Mumbai - MPCB",2026-12-18T03:00:00+00:00,37.7
+"Colaba, Mumbai - MPCB",2026-12-18T04:00:00+00:00,37.4
+"Colaba, Mumbai - MPCB",2026-12-18T05:00:00+00:00,37.0
+"Colaba, Mumbai - MPCB",2026-12-18T06:00:00+00:00,37.9
+"Colaba, Mumbai - MPCB",2026-12-18T07:00:00+00:00,35.4
+"Colaba, Mumbai - MPCB",2026-12-18T08:00:00+00:00,36.6
+"Colaba, Mumbai - MPCB",2026-12-18T09:00:00+00:00,37.4
+"Colaba, Mumbai - MPCB",2026-12-18T10:00:00+00:00,33.0
+"Colaba, Mumbai - MPCB",2026-12-18T11:00:00+00:00,34.3
+"Colaba, Mumbai - MPCB",2026-12-18T12:00:00+00:00,38.3
+"Colaba, Mumbai - MPCB",2026-12-18T13:00:00+00:00,34.8
+"Colaba, Mumbai - MPCB",2026-12-18T14:00:00+00:00,33.3
+"Colaba, Mumbai - MPCB",2026-12-18T15:00:00+00:00,36.6
+"Colaba, Mumbai - MPCB",2026-12-18T16:00:00+00:00,35.8
+"Colaba, Mumbai - MPCB",2026-12-18T17:00:00+00:00,32.7
+"Colaba, Mumbai - MPCB",2026-12-18T18:00:00+00:00,33.5
+"Colaba, Mumbai - MPCB",2026-12-18T19:00:00+00:00,31.0
+"Colaba, Mumbai - MPCB",2026-12-18T20:00:00+00:00,32.3
+"Colaba, Mumbai - MPCB",2026-12-18T21:00:00+00:00,31.1
+"Colaba, Mumbai - MPCB",2026-12-18T22:00:00+00:00,32.6
+"Colaba, Mumbai - MPCB",2026-12-18T23:00:00+00:00,35.3
+"Colaba, Mumbai - MPCB",2026-12-19T00:00:00+00:00,34.1
+"Colaba, Mumbai - MPCB",2026-12-19T01:00:00+00:00,33.7
+"Colaba, Mumbai - MPCB",2026-12-19T02:00:00+00:00,34.0
+"Colaba, Mumbai - MPCB",2026-12-19T03:00:00+00:00,36.0
+"Colaba, Mumbai - MPCB",2026-12-19T04:00:00+00:00,35.1
+"Colaba, Mumbai - MPCB",2026-12-19T05:00:00+00:00,34.7
+"Colaba, Mumbai - MPCB",2026-12-19T06:00:00+00:00,36.3
+"Colaba, Mumbai - MPCB",2026-12-19T07:00:00+00:00,34.4
+"Colaba, Mumbai - MPCB",2026-12-19T08:00:00+00:00,34.3
+"Colaba, Mumbai - MPCB",2026-12-19T09:00:00+00:00,35.0
+"Colaba, Mumbai - MPCB",2026-12-19T10:00:00+00:00,38.3
+"Colaba, Mumbai - MPCB",2026-12-19T11:00:00+00:00,34.8
+"Colaba, Mumbai - MPCB",2026-12-19T12:00:00+00:00,32.0
+"Colaba, Mumbai - MPCB",2026-12-19T13:00:00+00:00,36.7
+"Colaba, Mumbai - MPCB",2026-12-19T14:00:00+00:00,35.1
+"Colaba, Mumbai - MPCB",2026-12-19T15:00:00+00:00,35.6
+"Colaba, Mumbai - MPCB",2026-12-19T16:00:00+00:00,35.7
+"Colaba, Mumbai - MPCB",2026-12-19T17:00:00+00:00,34.3
+"Colaba, Mumbai - MPCB",2026-12-19T18:00:00+00:00,34.1
+"Colaba, Mumbai - MPCB",2026-12-19T19:00:00+00:00,49.3
+"Colaba, Mumbai - MPCB",2026-12-19T20:00:00+00:00,52.7
+"Colaba, Mumbai - MPCB",2026-12-19T21:00:00+00:00,57.5
+"Colaba, Mumbai - MPCB",2026-12-19T22:00:00+00:00,58.5
+"Colaba, Mumbai - MPCB",2026-12-19T23:00:00+00:00,61.8
+"Colaba, Mumbai - MPCB",2026-12-20T00:00:00+00:00,64.2
+"Colaba, Mumbai - MPCB",2026-12-20T01:00:00+00:00,64.4
+"Colaba, Mumbai - MPCB",2026-12-20T02:00:00+00:00,48.8
+"Colaba, Mumbai - MPCB",2026-12-20T03:00:00+00:00,45.1
+"Colaba, Mumbai - MPCB",2026-12-20T04:00:00+00:00,52.8
+"Colaba, Mumbai - MPCB",2026-12-20T05:00:00+00:00,54.5
+"Colaba, Mumbai - MPCB",2026-12-20T06:00:00+00:00,58.3
+"Colaba, Mumbai - MPCB",2026-12-20T07:00:00+00:00,59.9
+"Colaba, Mumbai - MPCB",2026-12-20T08:00:00+00:00,58.9
+"Colaba, Mumbai - MPCB",2026-12-20T09:00:00+00:00,62.7
+"Colaba, Mumbai - MPCB",2026-12-20T10:00:00+00:00,65.0
+"Colaba, Mumbai - MPCB",2026-12-20T11:00:00+00:00,61.5
+"Colaba, Mumbai - MPCB",2026-12-20T12:00:00+00:00,59.7
+"Colaba, Mumbai - MPCB",2026-12-20T13:00:00+00:00,61.7
+"Colaba, Mumbai - MPCB",2026-12-20T14:00:00+00:00,65.6
+"Colaba, Mumbai - MPCB",2026-12-20T15:00:00+00:00,53.1
+"Colaba, Mumbai - MPCB",2026-12-20T16:00:00+00:00,48.4
+"Colaba, Mumbai - MPCB",2026-12-20T17:00:00+00:00,48.5
+"Colaba, Mumbai - MPCB",2026-12-20T18:00:00+00:00,54.0
+"Colaba, Mumbai - MPCB",2026-12-20T19:00:00+00:00,44.2
+"Colaba, Mumbai - MPCB",2026-12-20T20:00:00+00:00,42.3
+"Colaba, Mumbai - MPCB",2026-12-20T21:00:00+00:00,46.3
+"Colaba, Mumbai - MPCB",2026-12-20T22:00:00+00:00,54.2
+"Colaba, Mumbai - MPCB",2026-12-20T23:00:00+00:00,64.5
+"Colaba, Mumbai - MPCB",2026-12-21T00:00:00+00:00,71.9
+"Colaba, Mumbai - MPCB",2026-12-21T01:00:00+00:00,73.0
+"Colaba, Mumbai - MPCB",2026-12-21T07:00:00+00:00,72.1
+"Colaba, Mumbai - MPCB",2026-12-21T08:00:00+00:00,61.8
+"Colaba, Mumbai - MPCB",2026-12-21T09:00:00+00:00,56.6
+"Colaba, Mumbai - MPCB",2026-12-21T10:00:00+00:00,50.6
+"Colaba, Mumbai - MPCB",2026-12-21T11:00:00+00:00,48.9
+"Colaba, Mumbai - MPCB",2026-12-21T12:00:00+00:00,47.0
+"Colaba, Mumbai - MPCB",2026-12-21T13:00:00+00:00,46.9
+"Colaba, Mumbai - MPCB",2026-12-21T14:00:00+00:00,46.9
+"Colaba, Mumbai - MPCB",2026-12-21T15:00:00+00:00,49.0
+"Colaba, Mumbai - MPCB",2026-12-21T16:00:00+00:00,53.0
+"Colaba, Mumbai - MPCB",2026-12-21T17:00:00+00:00,56.0
+"Kurla, Mumbai - MPCB",2026-12-17T19:00:00+00:00,89.6
+"Kurla, Mumbai - MPCB",2026-12-17T20:00:00+00:00,81.4
+"Kurla, Mumbai - MPCB",2026-12-17T21:00:00+00:00,71.1
+"Kurla, Mumbai - MPCB",2026-12-17T22:00:00+00:00,77.7
+"Kurla, Mumbai - MPCB",2026-12-17T23:00:00+00:00,79.6
+"Kurla, Mumbai - MPCB",2026-12-18T00:00:00+00:00,67.0
+"Kurla, Mumbai - MPCB",2026-12-18T01:00:00+00:00,69.7
+"Kurla, Mumbai - MPCB",2026-12-18T02:00:00+00:00,68.7
+"Kurla, Mumbai - MPCB",2026-12-18T03:00:00+00:00,75.1
+"Kurla, Mumbai - MPCB",2026-12-18T04:00:00+00:00,65.8
+"Kurla, Mumbai - MPCB",2026-12-18T05:00:00+00:00,48.2
+"Kurla, Mumbai - MPCB",2026-12-18T06:00:00+00:00,43.3
+"Kurla, Mumbai - MPCB",2026-12-18T07:00:00+00:00,43.4
+"Kurla, Mumbai - MPCB",2026-12-18T08:00:00+00:00,43.8
+"Kurla, Mumbai - MPCB",2026-12-18T09:00:00+00:00,35.6
+"Kurla, Mumbai - MPCB",2026-12-18T10:00:00+00:00,37.4
+"Kurla, Mumbai - MPCB",2026-12-18T11:00:00+00:00,39.7
+"Kurla, Mumbai - MPCB",2026-12-18T12:00:00+00:00,41.7
+"Kurla, Mumbai - MPCB",2026-12-18T13:00:00+00:00,43.9
+"Kurla, Mumbai - MPCB",2026-12-18T14:00:00+00:00,47.7
+"Kurla, Mumbai - MPCB",2026-12-18T15:00:00+00:00,37.8
+"Kurla, Mumbai - MPCB",2026-12-18T16:00:00+00:00,48.1
+"Kurla, Mumbai - MPCB",2026-12-18T17:00:00+00:00,63.5
+"Kurla, Mumbai - MPCB",2026-12-18T18:00:00+00:00,59.6
+"Kurla, Mumbai - MPCB",2026-12-18T19:00:00+00:00,67.6
+"Kurla, Mumbai - MPCB",2026-12-18T20:00:00+00:00,74.4
+"Kurla, Mumbai - MPCB",2026-12-18T21:00:00+00:00,69.8
+"Kurla, Mumbai - MPCB",2026-12-18T22:00:00+00:00,64.9
+"Kurla, Mumbai - MPCB",2026-12-18T23:00:00+00:00,63.2
+"Kurla, Mumbai - MPCB",2026-12-19T00:00:00+00:00,59.2
+"Kurla, Mumbai - MPCB",2026-12-19T01:00:00+00:00,62.8
+"Kurla, Mumbai - MPCB",2026-12-19T02:00:00+00:00,61.9
+"Kurla, Mumbai - MPCB",2026-12-19T03:00:00+00:00,52.8
+"Kurla, Mumbai - MPCB",2026-12-19T04:00:00+00:00,47.2
+"Kurla, Mumbai - MPCB",2026-12-19T05:00:00+00:00,49.7
+"Kurla, Mumbai - MPCB",2026-12-19T06:00:00+00:00,56.5
+"Kurla, Mumbai - MPCB",2026-12-19T07:00:00+00:00,58.4
+"Kurla, Mumbai - MPCB",2026-12-19T08:00:00+00:00,57.1
+"Kurla, Mumbai - MPCB",2026-12-19T09:00:00+00:00,51.2
+"Kurla, Mumbai - MPCB",2026-12-19T10:00:00+00:00,49.0
+"Kurla, Mumbai - MPCB",2026-12-19T11:00:00+00:00,50.2
+"Kurla, Mumbai - MPCB",2026-12-19T12:00:00+00:00,50.1
+"Kurla, Mumbai - MPCB",2026-12-19T13:00:00+00:00,46.4
+"Kurla, Mumbai - MPCB",2026-12-19T14:00:00+00:00,50.6
+"Kurla, Mumbai - MPCB",2026-12-19T15:00:00+00:00,58.9
+"Kurla, Mumbai - MPCB",2026-12-19T16:00:00+00:00,63.7
+"Kurla, Mumbai - MPCB",2026-12-19T17:00:00+00:00,71.0
+"Kurla, Mumbai - MPCB",2026-12-19T18:00:00+00:00,92.6
+"Kurla, Mumbai - MPCB",2026-12-19T19:00:00+00:00,85.9
+"Kurla, Mumbai - MPCB",2026-12-19T20:00:00+00:00,77.4
+"Kurla, Mumbai - MPCB",2026-12-19T21:00:00+00:00,69.1
+"Kurla, Mumbai - MPCB",2026-12-19T22:00:00+00:00,66.9
+"Kurla, Mumbai - MPCB",2026-12-19T23:00:00+00:00,59.0
+"Kurla, Mumbai - MPCB",2026-12-20T00:00:00+00:00,53.8
+"Kurla, Mumbai - MPCB",2026-12-20T01:00:00+00:00,51.8
+"Kurla, Mumbai - MPCB",2026-12-20T02:00:00+00:00,49.4
+"Kurla, Mumbai - MPCB",2026-12-20T03:00:00+00:00,49.0
+"Kurla, Mumbai - MPCB",2026-12-20T04:00:00+00:00,49.1
+"Kurla, Mumbai - MPCB",2026-12-20T05:00:00+00:00,55.2
+"Kurla, Mumbai - MPCB",2026-12-20T06:00:00+00:00,56.3
+"Kurla, Mumbai - MPCB",2026-12-20T07:00:00+00:00,64.3
+"Kurla, Mumbai - MPCB",2026-12-20T08:00:00+00:00,59.6
+"Kurla, Mumbai - MPCB",2026-12-20T09:00:00+00:00,54.5
+"Kurla, Mumbai - MPCB",2026-12-20T10:00:00+00:00,62.7
+"Kurla, Mumbai - MPCB",2026-12-20T11:00:00+00:00,61.3
+"Kurla, Mumbai - MPCB",2026-12-20T12:00:00+00:00,63.1
+"Kurla, Mumbai - MPCB",2026-12-20T13:00:00+00:00,62.8
+"Kurla, Mumbai - MPCB",2026-12-20T14:00:00+00:00,64.7
+"Kurla, Mumbai - MPCB",2026-12-20T15:00:00+00:00,68.1
+"Kurla, Mumbai - MPCB",2026-12-20T16:00:00+00:00,66.0
+"Kurla, Mumbai - MPCB",2026-12-20T17:00:00+00:00,66.5
+"Kurla, Mumbai - MPCB",2026-12-20T18:00:00+00:00,72.8
+"Kurla, Mumbai - MPCB",2026-12-20T19:00:00+00:00,67.3
+"Kurla, Mumbai - MPCB",2026-12-20T20:00:00+00:00,64.9
+"Kurla, Mumbai - MPCB",2026-12-20T21:00:00+00:00,58.9
+"Kurla, Mumbai - MPCB",2026-12-20T22:00:00+00:00,56.2
+"Kurla, Mumbai - MPCB",2026-12-20T23:00:00+00:00,59.4
+"Kurla, Mumbai - MPCB",2026-12-21T00:00:00+00:00,68.8
+"Kurla, Mumbai - MPCB",2026-12-21T01:00:00+00:00,69.8
+"Kurla, Mumbai - MPCB",2026-12-21T08:00:00+00:00,53.8
+"Kurla, Mumbai - MPCB",2026-12-21T09:00:00+00:00,54.0
+"Kurla, Mumbai - MPCB",2026-12-21T10:00:00+00:00,54.4
+"Kurla, Mumbai - MPCB",2026-12-21T11:00:00+00:00,60.8
+"Kurla, Mumbai - MPCB",2026-12-21T12:00:00+00:00,61.6
+"Kurla, Mumbai - MPCB",2026-12-21T13:00:00+00:00,56.6
+"Kurla, Mumbai - MPCB",2026-12-21T14:00:00+00:00,61.8
+"Kurla, Mumbai - MPCB",2026-12-21T15:00:00+00:00,64.3
+"Kurla, Mumbai - MPCB",2026-12-21T16:00:00+00:00,69.3
+"Kurla, Mumbai - MPCB",2026-12-21T17:00:00+00:00,72.2
+"Mahape, Navi Mumbai - MPCB",2026-12-17T19:00:00+00:00,62.7
+"Mahape, Navi Mumbai - MPCB",2026-12-17T20:00:00+00:00,59.5
+"Mahape, Navi Mumbai - MPCB",2026-12-17T21:00:00+00:00,50.6
+"Mahape, Navi Mumbai - MPCB",2026-12-17T22:00:00+00:00,39.7
+"Mahape, Navi Mumbai - MPCB",2026-12-17T23:00:00+00:00,39.7
+"Mahape, Navi Mumbai - MPCB",2026-12-18T00:00:00+00:00,27.7
+"Mahape, Navi Mumbai - MPCB",2026-12-18T01:00:00+00:00,25.4
+"Mahape, Navi Mumbai - MPCB",2026-12-18T02:00:00+00:00,28.2
+"Mahape, Navi Mumbai - MPCB",2026-12-18T03:00:00+00:00,28.5
+"Mahape, Navi Mumbai - MPCB",2026-12-18T04:00:00+00:00,27.5
+"Mahape, Navi Mumbai - MPCB",2026-12-18T05:00:00+00:00,38.0
+"Mahape, Navi Mumbai - MPCB",2026-12-18T06:00:00+00:00,38.8
+"Mahape, Navi Mumbai - MPCB",2026-12-18T07:00:00+00:00,35.0
+"Mahape, Navi Mumbai - MPCB",2026-12-18T08:00:00+00:00,32.2
+"Mahape, Navi Mumbai - MPCB",2026-12-18T09:00:00+00:00,33.0
+"Mahape, Navi Mumbai - MPCB",2026-12-18T10:00:00+00:00,25.0
+"Mahape, Navi Mumbai - MPCB",2026-12-18T11:00:00+00:00,34.5
+"Mahape, Navi Mumbai - MPCB",2026-12-18T12:00:00+00:00,41.3
+"Mahape, Navi Mumbai - MPCB",2026-12-18T13:00:00+00:00,50.7
+"Mahape, Navi Mumbai - MPCB",2026-12-18T14:00:00+00:00,63.4
+"Mahape, Navi Mumbai - MPCB",2026-12-18T15:00:00+00:00,83.2
+"Mahape, Navi Mumbai - MPCB",2026-12-18T16:00:00+00:00,73.9
+"Mahape, Navi Mumbai - MPCB",2026-12-18T17:00:00+00:00,77.3
+"Mahape, Navi Mumbai - MPCB",2026-12-18T18:00:00+00:00,91.0
+"Mahape, Navi Mumbai - MPCB",2026-12-18T19:00:00+00:00,72.8
+"Mahape, Navi Mumbai - MPCB",2026-12-18T20:00:00+00:00,53.9
+"Mahape, Navi Mumbai - MPCB",2026-12-18T21:00:00+00:00,51.0
+"Mahape, Navi Mumbai - MPCB",2026-12-18T22:00:00+00:00,67.9
+"Mahape, Navi Mumbai - MPCB",2026-12-18T23:00:00+00:00,84.4
+"Mahape, Navi Mumbai - MPCB",2026-12-19T00:00:00+00:00,77.0
+"Mahape, Navi Mumbai - MPCB",2026-12-19T01:00:00+00:00,65.1
+"Mahape, Navi Mumbai - MPCB",2026-12-19T02:00:00+00:00,56.1
+"Mahape, Navi Mumbai - MPCB",2026-12-19T03:00:00+00:00,22.4
+"Mahape, Navi Mumbai - MPCB",2026-12-19T04:00:00+00:00,22.9
+"Mahape, Navi Mumbai - MPCB",2026-12-19T05:00:00+00:00,28.1
+"Mahape, Navi Mumbai - MPCB",2026-12-19T06:00:00+00:00,41.8
+"Mahape, Navi Mumbai - MPCB",2026-12-19T07:00:00+00:00,54.0
+"Mahape, Navi Mumbai - MPCB",2026-12-19T08:00:00+00:00,53.4
+"Mahape, Navi Mumbai - MPCB",2026-12-19T09:00:00+00:00,25.2
+"Mahape, Navi Mumbai - MPCB",2026-12-19T10:00:00+00:00,31.1
+"Mahape, Navi Mumbai - MPCB",2026-12-19T11:00:00+00:00,58.9
+"Mahape, Navi Mumbai - MPCB",2026-12-19T12:00:00+00:00,74.9
+"Mahape, Navi Mumbai - MPCB",2026-12-19T13:00:00+00:00,37.6
+"Mahape, Navi Mumbai - MPCB",2026-12-19T14:00:00+00:00,60.8
+"Mahape, Navi Mumbai - MPCB",2026-12-19T15:00:00+00:00,70.1
+"Mahape, Navi Mumbai - MPCB",2026-12-19T16:00:00+00:00,53.6
+"Mahape, Navi Mumbai - MPCB",2026-12-19T17:00:00+00:00,32.6
+"Mahape, Navi Mumbai - MPCB",2026-12-19T18:00:00+00:00,29.4
+"Mahape, Navi Mumbai - MPCB",2026-12-19T19:00:00+00:00,41.3
+"Mahape, Navi Mumbai - MPCB",2026-12-19T20:00:00+00:00,40.6
+"Mahape, Navi Mumbai - MPCB",2026-12-19T21:00:00+00:00,45.7
+"Mahape, Navi Mumbai - MPCB",2026-12-19T22:00:00+00:00,57.3
+"Mahape, Navi Mumbai - MPCB",2026-12-19T23:00:00+00:00,43.8
+"Mahape, Navi Mumbai - MPCB",2026-12-20T00:00:00+00:00,38.4
+"Mahape, Navi Mumbai - MPCB",2026-12-20T01:00:00+00:00,27.5
+"Mahape, Navi Mumbai - MPCB",2026-12-20T02:00:00+00:00,34.3
+"Mahape, Navi Mumbai - MPCB",2026-12-20T16:00:00+00:00,48.7
+"Mahape, Navi Mumbai - MPCB",2026-12-20T17:00:00+00:00,51.5
+"Mahape, Navi Mumbai - MPCB",2026-12-20T18:00:00+00:00,58.1
+"Mahape, Navi Mumbai - MPCB",2026-12-20T19:00:00+00:00,50.5
+"Mahape, Navi Mumbai - MPCB",2026-12-20T20:00:00+00:00,46.4
+"Mahape, Navi Mumbai - MPCB",2026-12-20T21:00:00+00:00,45.1
+"Mahape, Navi Mumbai - MPCB",2026-12-20T22:00:00+00:00,47.0
+"Mahape, Navi Mumbai - MPCB",2026-12-20T23:00:00+00:00,33.4
+"Mahape, Navi Mumbai - MPCB",2026-12-21T00:00:00+00:00,44.3
+"Mahape, Navi Mumbai - MPCB",2026-12-21T01:00:00+00:00,46.9
+"Mahape, Navi Mumbai - MPCB",2026-12-21T08:00:00+00:00,54.6
+"Mahape, Navi Mumbai - MPCB",2026-12-21T09:00:00+00:00,38.9
+"Mahape, Navi Mumbai - MPCB",2026-12-21T10:00:00+00:00,37.1
+"Mahape, Navi Mumbai - MPCB",2026-12-21T11:00:00+00:00,41.3
+"Mahape, Navi Mumbai - MPCB",2026-12-21T12:00:00+00:00,37.4
+"Mahape, Navi Mumbai - MPCB",2026-12-21T13:00:00+00:00,27.6
+"Mahape, Navi Mumbai - MPCB",2026-12-21T14:00:00+00:00,38.6
+"Mahape, Navi Mumbai - MPCB",2026-12-21T15:00:00+00:00,53.1
+"Mahape, Navi Mumbai - MPCB",2026-12-21T16:00:00+00:00,65.6
+"Mahape, Navi Mumbai - MPCB",2026-12-21T17:00:00+00:00,71.4
+"Powai, Mumbai - MPCB",2026-12-17T19:00:00+00:00,35.5
+"Powai, Mumbai - MPCB",2026-12-17T20:00:00+00:00,33.9
+"Powai, Mumbai - MPCB",2026-12-17T21:00:00+00:00,33.4
+"Powai, Mumbai - MPCB",2026-12-17T22:00:00+00:00,26.2
+"Powai, Mumbai - MPCB",2026-12-17T23:00:00+00:00,28.4
+"Powai, Mumbai - MPCB",2026-12-18T00:00:00+00:00,29.7
+"Powai, Mumbai - MPCB",2026-12-18T01:00:00+00:00,31.4
+"Powai, Mumbai - MPCB",2026-12-18T02:00:00+00:00,35.5
+"Powai, Mumbai - MPCB",2026-12-18T03:00:00+00:00,44.9
+"Powai, Mumbai - MPCB",2026-12-18T04:00:00+00:00,51.3
+"Powai, Mumbai - MPCB",2026-12-18T05:00:00+00:00,40.1
+"Powai, Mumbai - MPCB",2026-12-18T06:00:00+00:00,46.2
+"Powai, Mumbai - MPCB",2026-12-18T07:00:00+00:00,55.9
+"Powai, Mumbai - MPCB",2026-12-18T08:00:00+00:00,48.2
+"Powai, Mumbai - MPCB",2026-12-18T09:00:00+00:00,41.1
+"Powai, Mumbai - MPCB",2026-12-18T10:00:00+00:00,32.1
+"Powai, Mumbai - MPCB",2026-12-18T11:00:00+00:00,30.0
+"Powai, Mumbai - MPCB",2026-12-18T12:00:00+00:00,39.0
+"Powai, Mumbai - MPCB",2026-12-18T13:00:00+00:00,34.8
+"Powai, Mumbai - MPCB",2026-12-18T14:00:00+00:00,28.3
+"Powai, Mumbai - MPCB",2026-12-18T15:00:00+00:00,23.4
+"Powai, Mumbai - MPCB",2026-12-18T16:00:00+00:00,24.1
+"Powai, Mumbai - MPCB",2026-12-18T17:00:00+00:00,27.7
+"Powai, Mumbai - MPCB",2026-12-18T18:00:00+00:00,29.7
+"Powai, Mumbai - MPCB",2026-12-18T19:00:00+00:00,27.3
+"Powai, Mumbai - MPCB",2026-12-18T20:00:00+00:00,31.1
+"Powai, Mumbai - MPCB",2026-12-18T21:00:00+00:00,36.4
+"Powai, Mumbai - MPCB",2026-12-18T22:00:00+00:00,48.4
+"Powai, Mumbai - MPCB",2026-12-18T23:00:00+00:00,37.9
+"Powai, Mumbai - MPCB",2026-12-19T00:00:00+00:00,32.3
+"Powai, Mumbai - MPCB",2026-12-19T01:00:00+00:00,28.7
+"Powai, Mumbai - MPCB",2026-12-19T02:00:00+00:00,29.2
+"Powai, Mumbai - MPCB",2026-12-19T03:00:00+00:00,40.3
+"Powai, Mumbai - MPCB",2026-12-19T04:00:00+00:00,39.2
+"Powai, Mumbai - MPCB",2026-12-19T05:00:00+00:00,47.9
+"Powai, Mumbai - MPCB",2026-12-19T06:00:00+00:00,59.5
+"Powai, Mumbai - MPCB",2026-12-19T07:00:00+00:00,62.4
+"Powai, Mumbai - MPCB",2026-12-19T08:00:00+00:00,60.4
+"Powai, Mumbai - MPCB",2026-12-19T09:00:00+00:00,48.1
+"Powai, Mumbai - MPCB",2026-12-19T10:00:00+00:00,33.5
+"Powai, Mumbai - MPCB",2026-12-19T11:00:00+00:00,42.1
+"Powai, Mumbai - MPCB",2026-12-19T12:00:00+00:00,52.4
+"Powai, Mumbai - MPCB",2026-12-19T13:00:00+00:00,50.6
+"Powai, Mumbai - MPCB",2026-12-19T14:00:00+00:00,31.1
+"Powai, Mumbai - MPCB",2026-12-19T15:00:00+00:00,32.7
+"Powai, Mumbai - MPCB",2026-12-19T16:00:00+00:00,35.4
+"Powai, Mumbai - MPCB",2026-12-19T17:00:00+00:00,31.0
+"Powai, Mumbai - MPCB",2026-12-19T18:00:00+00:00,35.4
+"Powai, Mumbai - MPCB",2026-12-19T19:00:00+00:00,35.3
+"Powai, Mumbai - MPCB",2026-12-19T20:00:00+00:00,47.0
+"Powai, Mumbai - MPCB",2026-12-19T21:00:00+00:00,44.7
+"Powai, Mumbai - MPCB",2026-12-19T22:00:00+00:00,41.3
+"Powai, Mumbai - MPCB",2026-12-19T23:00:00+00:00,38.8
+"Powai, Mumbai - MPCB",2026-12-20T00:00:00+00:00,37.2
+"Powai, Mumbai - MPCB",2026-12-20T01:00:00+00:00,40.0
+"Powai, Mumbai - MPCB",2026-12-20T02:00:00+00:00,39.2
+"Powai, Mumbai - MPCB",2026-12-20T03:00:00+00:00,39.4
+"Powai, Mumbai - MPCB",2026-12-20T04:00:00+00:00,43.8
+"Powai, Mumbai - MPCB",2026-12-20T05:00:00+00:00,49.8
+"Powai, Mumbai - MPCB",2026-12-20T06:00:00+00:00,59.5
+"Powai, Mumbai - MPCB",2026-12-20T07:00:00+00:00,58.9
+"Powai, Mumbai - MPCB",2026-12-20T08:00:00+00:00,57.5
+"Powai, Mumbai - MPCB",2026-12-20T09:00:00+00:00,48.4
+"Powai, Mumbai - MPCB",2026-12-20T10:00:00+00:00,43.0
+"Powai, Mumbai - MPCB",2026-12-20T11:00:00+00:00,55.2
+"Powai, Mumbai - MPCB",2026-12-20T12:00:00+00:00,58.1
+"Powai, Mumbai - MPCB",2026-12-20T13:00:00+00:00,51.8
+"Powai, Mumbai - MPCB",2026-12-20T14:00:00+00:00,48.9
+"Powai, Mumbai - MPCB",2026-12-20T15:00:00+00:00,42.8
+"Powai, Mumbai - MPCB",2026-12-20T16:00:00+00:00,34.5
+"Powai, Mumbai - MPCB",2026-12-20T17:00:00+00:00,35.4
+"Powai, Mumbai - MPCB",2026-12-20T18:00:00+00:00,34.2
+"Powai, Mumbai - MPCB",2026-12-20T19:00:00+00:00,31.7
+"Powai, Mumbai - MPCB",2026-12-20T20:00:00+00:00,29.9
+"Powai, Mumbai - MPCB",2026-12-20T21:00:00+00:00,29.2
+"Powai, Mumbai - MPCB",2026-12-20T22:00:00+00:00,28.5
+"Powai, Mumbai - MPCB",2026-12-20T23:00:00+00:00,31.4
+"Powai, Mumbai - MPCB",2026-12-21T00:00:00+00:00,39.3
+"Powai, Mumbai - MPCB",2026-12-21T01:00:00+00:00,40.5
+"Powai, Mumbai - MPCB",2026-12-21T06:00:00+00:00,60.0
+"Powai, Mumbai - MPCB",2026-12-21T07:00:00+00:00,59.7
+"Powai, Mumbai - MPCB",2026-12-21T08:00:00+00:00,63.8
+"Powai, Mumbai - MPCB",2026-12-21T09:00:00+00:00,54.4
+"Powai, Mumbai - MPCB",2026-12-21T10:00:00+00:00,46.6
+"Powai, Mumbai - MPCB",2026-12-21T11:00:00+00:00,53.1
+"Powai, Mumbai - MPCB",2026-12-21T12:00:00+00:00,54.8
+"Powai, Mumbai - MPCB",2026-12-21T13:00:00+00:00,51.6
+"Powai, Mumbai - MPCB",2026-12-21T14:00:00+00:00,51.6
+"Powai, Mumbai - MPCB",2026-12-21T15:00:00+00:00,45.8
+"Powai, Mumbai - MPCB",2026-12-21T16:00:00+00:00,43.6
+"Powai, Mumbai - MPCB",2026-12-21T17:00:00+00:00,41.1

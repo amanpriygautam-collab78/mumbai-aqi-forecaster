@@ -1,6 +1,18 @@
-.venv/
-data/
-models/
+# secrets and local stuff: never uploaded
 .env
+.venv/
 __pycache__/
 .ipynb_checkpoints/
+logs/
+site/
+
+# data: only upload the station list and the live monitoring logs (the big history files stay local)
+data/*
+!data/raw/
+data/raw/*
+!data/raw/chosen_stations.csv
+!data/monitor/
+
+# models: only upload the model the forecasts use
+models/*
+!models/lgbm_v2.joblib

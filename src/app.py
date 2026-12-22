@@ -10,6 +10,9 @@ from background import skyline_css
 from i18n import BAND_TEXT, LANGS, chart_day_expr, hour_day, station_name, tr, when
 
 API = "http://localhost:8000"
+# Online version: the hourly GitHub job publishes all forecasts as one JSON file on GitHub Pages.
+# Put your Pages address here (ending in /api). Leave it empty to use the local API instead.
+DATA_URL = ""
 
 # India's air quality bands for PM2.5 (µg/m³): upper limit and colour. Names and advice are in i18n.py.
 BANDS = [(30, "#22C55E"), (60, "#A3E635"), (90, "#FACC15"), (120, "#FB923C"), (250, "#F87171"), (10_000, "#E11D48")]
@@ -25,7 +28,26 @@ def band(value):
             return name, color, advice
 
 
+@st.cache_data(ttl=600)          # download all.json at most once every 10 minutes
+def load_all():
+    r = requests.get(f"{DATA_URL}/all.json", timeout=30)
+    r.raise_for_status()
+    return r.json()
+
+
 def get(path, **params):
+    """Answer like the API does: from GitHub Pages if DATA_URL is set, otherwise from the local API."""
+    if DATA_URL:
+        data = load_all()
+        if path == "/stations":
+            return data["stations"]
+        if path == "/accuracy":
+            return data["accuracy"]
+        if path == "/forecast":
+            fc = data["forecasts"].get(params["station"])
+            if fc is None:
+                raise requests.HTTPError(f"no forecast for {params['station']}")
+            return fc
     r = requests.get(f"{API}{path}", params=params, timeout=30)
     r.raise_for_status()
     return r.json()

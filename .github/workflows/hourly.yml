@@ -1,0 +1,58 @@
+# Runs every hour on GitHub's computers (free for public repos):
+# fetch live data -> make forecasts -> save the monitoring CSVs -> publish JSON on GitHub Pages.
+name: Hourly forecast
+
+on:
+  schedule:
+    - cron: "17 * * * *"      # minute 17 of every hour (UTC). GitHub may start it a few minutes late.
+  workflow_dispatch:           # adds a "Run workflow" button so you can run it by hand
+
+permissions:
+  contents: write              # to commit the updated data/monitor files
+  pages: write                 # to publish on GitHub Pages
+  id-token: write
+
+concurrency:
+  group: hourly-forecast
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements-cloud.txt
+
+      - name: Install packages
+        run: pip install -r requirements-cloud.txt
+
+      - name: Fetch live data and make forecasts
+        run: python src/update.py
+        env:
+          OPENAQ_API_KEY: ${{ secrets.OPENAQ_API_KEY }}
+
+      - name: Write the JSON files
+        run: python src/publish.py
+
+      - name: Save monitoring data back to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/monitor
+          git diff --cached --quiet || git commit -m "Hourly update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
