@@ -12,7 +12,7 @@ from i18n import BAND_TEXT, LANGS, chart_day_expr, hour_day, station_name, tr, w
 API = "http://localhost:8000"
 # Online version: the hourly GitHub job publishes all forecasts as one JSON file on GitHub Pages.
 # Put your Pages address here (ending in /api). Leave it empty to use the local API instead.
-DATA_URL = ""
+DATA_URL = "https://amanpriygautam-collab78.github.io/mumbai-aqi-forecaster/api"
 
 # India's air quality bands for PM2.5 (µg/m³): upper limit and colour. Names and advice are in i18n.py.
 BANDS = [(30, "#22C55E"), (60, "#A3E635"), (90, "#FACC15"), (120, "#FB923C"), (250, "#F87171"), (10_000, "#E11D48")]
