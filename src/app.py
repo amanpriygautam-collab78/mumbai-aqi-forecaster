@@ -7,6 +7,7 @@ import requests
 import streamlit as st
 
 from background import skyline_css
+from godec_logo import GODEC_SVG
 from i18n import BAND_TEXT, LANGS, chart_day_expr, hour_day, station_name, tr, when
 
 API = "http://localhost:8000"
@@ -103,6 +104,7 @@ h1, h2, h3, .big { font-family: 'Space Grotesk', 'Noto Sans Devanagari', sans-se
 .hero-title { font-family: 'Space Grotesk', 'Noto Sans Devanagari', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1; color: #FFFFFF; }
 .hero-sub { margin-top: 10px; font-size: 15px; color: #E2E8F0; }
 @media (max-width: 900px) { .hero { height: 260px; } .hero-title { font-size: 30px; } }
+.godec svg{height:32px;width:auto;display:block;margin:12px 0}
 </style>
 """, unsafe_allow_html=True)
 
@@ -144,8 +146,11 @@ except requests.exceptions.ConnectionError:
     st.error("Can't reach the API. Start it first: `cd src && uvicorn api:app --reload`")
     st.stop()
 
-# ---------- language buttons (top right) ----------
-_, lang_col = st.columns([3, 1])
+# ---------- Godec logo (top left) + language buttons (top right) ----------
+logo_col, _, lang_col = st.columns([1, 2, 1], vertical_alignment="center")
+with logo_col:
+    # color = the logo's handle and letters (white on our dark background)
+    st.markdown(f'<div class="godec" style="color:#FFFFFF">{GODEC_SVG}</div>', unsafe_allow_html=True)
 with lang_col:
     choice = st.segmented_control("Language", list(LANGS), default="English", key="lang_choice",
                                   label_visibility="collapsed") or "English"
