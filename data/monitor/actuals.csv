@@ -1308,6 +1308,42 @@ station,time,pm25
 "Chakala-Andheri East, Mumbai - IITM",2026-12-28T14:00:00+00:00,4.1
 "Chakala-Andheri East, Mumbai - IITM",2026-12-28T15:00:00+00:00,38.9
 "Chakala-Andheri East, Mumbai - IITM",2026-12-28T16:00:00+00:00,38.3
+"Colaba, Mumbai - MPCB",2026-12-28T08:00:00+00:00,35.8
+"Colaba, Mumbai - MPCB",2026-12-28T09:00:00+00:00,34.8
+"Colaba, Mumbai - MPCB",2026-12-28T10:00:00+00:00,33.5
+"Colaba, Mumbai - MPCB",2026-12-28T11:00:00+00:00,34.2
+"Colaba, Mumbai - MPCB",2026-12-28T12:00:00+00:00,39.9
+"Colaba, Mumbai - MPCB",2026-12-28T13:00:00+00:00,49.4
+"Colaba, Mumbai - MPCB",2026-12-28T14:00:00+00:00,42.0
+"Colaba, Mumbai - MPCB",2026-12-28T15:00:00+00:00,42.8
+"Colaba, Mumbai - MPCB",2026-12-28T16:00:00+00:00,45.9
+"Kurla, Mumbai - MPCB",2026-12-28T08:00:00+00:00,55.8
+"Kurla, Mumbai - MPCB",2026-12-28T09:00:00+00:00,49.4
+"Kurla, Mumbai - MPCB",2026-12-28T10:00:00+00:00,47.6
+"Kurla, Mumbai - MPCB",2026-12-28T11:00:00+00:00,49.7
+"Kurla, Mumbai - MPCB",2026-12-28T12:00:00+00:00,48.2
+"Kurla, Mumbai - MPCB",2026-12-28T13:00:00+00:00,51.3
+"Kurla, Mumbai - MPCB",2026-12-28T14:00:00+00:00,57.2
+"Kurla, Mumbai - MPCB",2026-12-28T15:00:00+00:00,62.7
+"Kurla, Mumbai - MPCB",2026-12-28T16:00:00+00:00,70.5
+"Mahape, Navi Mumbai - MPCB",2026-12-28T08:00:00+00:00,30.0
+"Mahape, Navi Mumbai - MPCB",2026-12-28T09:00:00+00:00,27.8
+"Mahape, Navi Mumbai - MPCB",2026-12-28T10:00:00+00:00,30.9
+"Mahape, Navi Mumbai - MPCB",2026-12-28T11:00:00+00:00,36.5
+"Mahape, Navi Mumbai - MPCB",2026-12-28T12:00:00+00:00,39.2
+"Mahape, Navi Mumbai - MPCB",2026-12-28T13:00:00+00:00,35.7
+"Mahape, Navi Mumbai - MPCB",2026-12-28T14:00:00+00:00,28.0
+"Mahape, Navi Mumbai - MPCB",2026-12-28T15:00:00+00:00,30.6
+"Mahape, Navi Mumbai - MPCB",2026-12-28T16:00:00+00:00,34.5
+"Powai, Mumbai - MPCB",2026-12-28T08:00:00+00:00,56.0
+"Powai, Mumbai - MPCB",2026-12-28T09:00:00+00:00,60.4
+"Powai, Mumbai - MPCB",2026-12-28T10:00:00+00:00,49.4
+"Powai, Mumbai - MPCB",2026-12-28T11:00:00+00:00,48.2
+"Powai, Mumbai - MPCB",2026-12-28T12:00:00+00:00,49.9
+"Powai, Mumbai - MPCB",2026-12-28T13:00:00+00:00,47.3
+"Powai, Mumbai - MPCB",2026-12-28T14:00:00+00:00,44.4
+"Powai, Mumbai - MPCB",2026-12-28T15:00:00+00:00,40.5
+"Powai, Mumbai - MPCB",2026-12-28T16:00:00+00:00,41.4
 "Chakala-Andheri East, Mumbai - IITM",2026-12-28T17:00:00+00:00,50.7
 "Chakala-Andheri East, Mumbai - IITM",2026-12-28T18:00:00+00:00,48.8
 "Chakala-Andheri East, Mumbai - IITM",2026-12-28T19:00:00+00:00,32.5
@@ -1345,15 +1381,6 @@ station,time,pm25
 "Chakala-Andheri East, Mumbai - IITM",2026-12-30T05:00:00+00:00,53.0
 "Chakala-Andheri East, Mumbai - IITM",2026-12-30T14:00:00+00:00,30.4
 "Chakala-Andheri East, Mumbai - IITM",2026-12-30T15:00:00+00:00,60.5
-"Colaba, Mumbai - MPCB",2026-12-28T08:00:00+00:00,35.8
-"Colaba, Mumbai - MPCB",2026-12-28T09:00:00+00:00,34.8
-"Colaba, Mumbai - MPCB",2026-12-28T10:00:00+00:00,33.5
-"Colaba, Mumbai - MPCB",2026-12-28T11:00:00+00:00,34.2
-"Colaba, Mumbai - MPCB",2026-12-28T12:00:00+00:00,39.9
-"Colaba, Mumbai - MPCB",2026-12-28T13:00:00+00:00,49.4
-"Colaba, Mumbai - MPCB",2026-12-28T14:00:00+00:00,42.0
-"Colaba, Mumbai - MPCB",2026-12-28T15:00:00+00:00,42.8
-"Colaba, Mumbai - MPCB",2026-12-28T16:00:00+00:00,45.9
 "Colaba, Mumbai - MPCB",2026-12-28T17:00:00+00:00,50.4
 "Colaba, Mumbai - MPCB",2026-12-28T18:00:00+00:00,53.0
 "Colaba, Mumbai - MPCB",2026-12-28T19:00:00+00:00,61.0
@@ -1401,15 +1428,6 @@ station,time,pm25
 "Colaba, Mumbai - MPCB",2026-12-30T13:00:00+00:00,72.6
 "Colaba, Mumbai - MPCB",2026-12-30T14:00:00+00:00,79.4
 "Colaba, Mumbai - MPCB",2026-12-30T15:00:00+00:00,86.0
-"Kurla, Mumbai - MPCB",2026-12-28T08:00:00+00:00,55.8
-"Kurla, Mumbai - MPCB",2026-12-28T09:00:00+00:00,49.4
-"Kurla, Mumbai - MPCB",2026-12-28T10:00:00+00:00,47.6
-"Kurla, Mumbai - MPCB",2026-12-28T11:00:00+00:00,49.7
-"Kurla, Mumbai - MPCB",2026-12-28T12:00:00+00:00,48.2
-"Kurla, Mumbai - MPCB",2026-12-28T13:00:00+00:00,51.3
-"Kurla, Mumbai - MPCB",2026-12-28T14:00:00+00:00,57.2
-"Kurla, Mumbai - MPCB",2026-12-28T15:00:00+00:00,62.7
-"Kurla, Mumbai - MPCB",2026-12-28T16:00:00+00:00,70.5
 "Kurla, Mumbai - MPCB",2026-12-28T17:00:00+00:00,74.1
 "Kurla, Mumbai - MPCB",2026-12-28T18:00:00+00:00,77.0
 "Kurla, Mumbai - MPCB",2026-12-28T19:00:00+00:00,88.8
@@ -1457,15 +1475,6 @@ station,time,pm25
 "Kurla, Mumbai - MPCB",2026-12-30T13:00:00+00:00,77.2
 "Kurla, Mumbai - MPCB",2026-12-30T14:00:00+00:00,81.2
 "Kurla, Mumbai - MPCB",2026-12-30T15:00:00+00:00,83.6
-"Mahape, Navi Mumbai - MPCB",2026-12-28T08:00:00+00:00,30.0
-"Mahape, Navi Mumbai - MPCB",2026-12-28T09:00:00+00:00,27.8
-"Mahape, Navi Mumbai - MPCB",2026-12-28T10:00:00+00:00,30.9
-"Mahape, Navi Mumbai - MPCB",2026-12-28T11:00:00+00:00,36.5
-"Mahape, Navi Mumbai - MPCB",2026-12-28T12:00:00+00:00,39.2
-"Mahape, Navi Mumbai - MPCB",2026-12-28T13:00:00+00:00,35.7
-"Mahape, Navi Mumbai - MPCB",2026-12-28T14:00:00+00:00,28.0
-"Mahape, Navi Mumbai - MPCB",2026-12-28T15:00:00+00:00,30.6
-"Mahape, Navi Mumbai - MPCB",2026-12-28T16:00:00+00:00,34.5
 "Mahape, Navi Mumbai - MPCB",2026-12-28T17:00:00+00:00,36.8
 "Mahape, Navi Mumbai - MPCB",2026-12-28T18:00:00+00:00,42.7
 "Mahape, Navi Mumbai - MPCB",2026-12-28T19:00:00+00:00,36.9
@@ -1513,15 +1522,6 @@ station,time,pm25
 "Mahape, Navi Mumbai - MPCB",2026-12-30T13:00:00+00:00,58.7
 "Mahape, Navi Mumbai - MPCB",2026-12-30T14:00:00+00:00,50.3
 "Mahape, Navi Mumbai - MPCB",2026-12-30T15:00:00+00:00,44.8
-"Powai, Mumbai - MPCB",2026-12-28T08:00:00+00:00,56.0
-"Powai, Mumbai - MPCB",2026-12-28T09:00:00+00:00,60.4
-"Powai, Mumbai - MPCB",2026-12-28T10:00:00+00:00,49.4
-"Powai, Mumbai - MPCB",2026-12-28T11:00:00+00:00,48.2
-"Powai, Mumbai - MPCB",2026-12-28T12:00:00+00:00,49.9
-"Powai, Mumbai - MPCB",2026-12-28T13:00:00+00:00,47.3
-"Powai, Mumbai - MPCB",2026-12-28T14:00:00+00:00,44.4
-"Powai, Mumbai - MPCB",2026-12-28T15:00:00+00:00,40.5
-"Powai, Mumbai - MPCB",2026-12-28T16:00:00+00:00,41.4
 "Powai, Mumbai - MPCB",2026-12-28T17:00:00+00:00,42.5
 "Powai, Mumbai - MPCB",2026-12-28T18:00:00+00:00,42.3
 "Powai, Mumbai - MPCB",2026-12-28T19:00:00+00:00,44.2
